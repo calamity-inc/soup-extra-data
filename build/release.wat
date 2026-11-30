@@ -201,6 +201,8 @@
 		(i32.or (i32.eq (local.get $asn) (i32.const 203273)))
 		;; Justin Harth trading as NexoSystems IT-Solutions
 		(i32.or (i32.eq (local.get $asn) (i32.const 213850)))
+		;; dataforest GmbH
+		(i32.or (i32.eq (local.get $asn) (i32.const 58212)))
 		;; xTom
 		(i32.or (i32.eq (local.get $asn) (i32.const 3214)))
 		(i32.or (i32.eq (local.get $asn) (i32.const 4785)))
