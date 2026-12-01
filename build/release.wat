@@ -193,6 +193,8 @@
 		(i32.or (i32.eq (local.get $asn) (i32.const 32727)))
 		;; Tech Futures Interactive Inc. (Cloud Singularity)
 		(i32.or (i32.eq (local.get $asn) (i32.const 394256)))
+		;; Private Networks Labs LLC
+		(i32.or (i32.eq (local.get $asn) (i32.const 399498)))
 		;; Hayashimo LLC
 		(i32.or (i32.eq (local.get $asn) (i32.const 399935)))
 		;; Cyber Data LLC
