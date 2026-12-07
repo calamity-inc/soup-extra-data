@@ -113,6 +113,8 @@
 		(i32.or (i32.eq (local.get $asn) (i32.const 58212)))
 		;; Anton Levin (VDSka hosting)
 		(i32.or (i32.eq (local.get $asn) (i32.const 50053)))
+		;; NEXTTRANSLATE LTD (PARSELY-AS)
+		(i32.or (i32.eq (local.get $asn) (i32.const 197622)))
 		;; xTom
 		(i32.or (i32.eq (local.get $asn) (i32.const 3214)))
 		(i32.or (i32.eq (local.get $asn) (i32.const 4785)))
