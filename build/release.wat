@@ -209,6 +209,8 @@
 		(i32.or (i32.eq (local.get $asn) (i32.const 50053)))
 		;; NEXTTRANSLATE LTD (PARSELY-AS)
 		(i32.or (i32.eq (local.get $asn) (i32.const 197622)))
+		;; WAIcore Ltd
+		(i32.or (i32.eq (local.get $asn) (i32.const 213887)))
 		;; xTom
 		(i32.or (i32.eq (local.get $asn) (i32.const 3214)))
 		(i32.or (i32.eq (local.get $asn) (i32.const 4785)))
